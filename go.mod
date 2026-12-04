@@ -1,8 +1,6 @@
 module github.com/libsql/libsql-shell-go
 
-go 1.22
-
-toolchain go1.22.1
+go 1.24.0
 
 require (
 	github.com/antlr4-go/antlr/v4 v4.13.1
